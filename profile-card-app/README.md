@@ -2,6 +2,10 @@
 
 A single-screen Flutter app that shows a profile card with an avatar, name, role and contact rows. The email address and phone number are placeholders.
 
+## Live demo
+
+[Open in DartPad](https://dartpad.dev/?id=f6eec0d502a6747670cce3ac3f374b78&s=3)
+
 ## Screenshot
 
 <img src="screenshot.png" alt="Profile card shown on a narrow phone screen" width="300">
